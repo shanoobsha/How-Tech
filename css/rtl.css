@@ -1,0 +1,141 @@
+body{
+    direction: rtl;
+}
+header .logo{
+    float: right;
+}
+header .hdRgt{
+    float: left;
+}
+header .hdRgt .enQlg{
+    float: left;
+}
+header .hdRgt .enQlg .lgSw {
+    float: right;
+}
+header .hdRgt .enQlg .enQbt{
+    margin-left: 0px; margin-right: 40px;
+}
+section.banner{
+    direction: ltr;
+}
+.services, .products, .brands{
+    direction: ltr;
+}
+.services .vwbtn {
+    float: left;
+}
+.services .tt, .rltPdt .ttl, .products .tt, .brands .tt, .inr-about .lft .abtBx .tt, .dftSc .lft .dftBx .tt{
+    border-right: 17px solid #ffcb08; border-left: none; padding-right: 22px;
+}
+.products .tt .srvicn {
+    float: left; margin-right: 14px;
+}
+.products .owl-nav{
+    right: inherit; left: 0px;
+}
+.products .owl-carousel {
+    display: inline-block;
+}
+.brands .lft{
+    float: right;
+}
+.brands .tt .srvicn{
+    float: left; margin-right: 14px;
+}
+.services .tt .srvicn{
+    float: left; margin-right: 14px;
+}
+.about .lft{
+    float: right;
+}
+footer .adS{
+    float: right;
+}
+footer .adS .fst{
+    float: left;
+}
+footer .adS .tt{
+    padding-left: 0px;
+    padding-right: 10px;
+    border-right: 5px solid #fff;
+    border-left: none;
+}
+footer .adS .qk ul{
+    padding-left: 0px;
+    padding-right: 15px;
+}
+footer .adS .cnt ul.scl li {
+    float: right;
+}
+footer .adS .cnt ul.scl li{
+    padding-right: 0px; padding-left: 6px;
+}
+.inr_banner .inB .tt::after{
+    left: inherit; right: 354px;
+}
+.inr_banner .inB .pgN a{
+    float: left;
+}
+.inr_banner .inB .pgN{
+    left: 0px; right: inherit;
+}
+.inr-about .lft{
+    float: right;
+}
+.inr-about .lft .abtBx .tt {
+    display: inline-block; float: inherit;
+}
+.inr-about .lft .abtBx .tt .tmG{
+    float: left; margin-right: 15px;
+}
+.inr-about .lft .abtBx{
+    padding: 5px 0px 0px 40px;
+}
+.dftSc .lft{
+    float: right; padding-right: 0px; padding-left: 40px;
+}
+.dftSc .rgt ul{
+    border-left: 10px solid #ffcb08; border-right: inherit;
+}
+.dftSc .rgt ul::before, .dftSc .rgt ul::after{
+    left: 0px; right: inherit;
+}
+.inr-prdt .tab_wrapper .prdtBx ul li{
+    padding-left: 25px; padding-right: 0px;
+}
+.inr-prdt .tab_wrapper .pdtBx .lft{
+    float: right;
+}
+.tab_wrapper > ul li {
+    float: right;
+}
+.signup .txt{
+    float: right;
+}
+.signup .rgt ul li{
+    float: right;
+}
+.signup .rgt ul li.inp{
+    padding-left: 12px; padding-right: inherit;
+}
+.contact .rgt .crB ul li{
+    float: right;
+}
+.contact .lft .cntbx ul.cntS li label{
+    float: right; padding-left: 8px; padding-right: inherit;
+}
+.contact .lft .cntbx ul.cntS li span{
+    float: right;
+}
+.contact .lft .cntbx ul.cntS li a{
+    float: right;
+}
+.contact .lft .cntbx ul.sclB li {
+    float: right;
+    padding-left: 10px;
+    padding-right: inherit;
+}
+.close-modal{
+    left: 17px; right: inherit;
+}
